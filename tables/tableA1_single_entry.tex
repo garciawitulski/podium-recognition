@@ -1,0 +1,34 @@
+\begin{table}[!htbp]\centering
+\caption{Model ladder in contests where neither lifter had another entry at the meet}\label{tab:single}
+\begin{threeparttable}
+\begin{tabular}{lccccc}
+\toprule
+ & (1) & (2) & (3) & (4) & (5) \\
+\midrule
+\multicolumn{6}{l}{\textit{Margin within 2\% of the 4th-place total}} \\
+Podium (3rd place) & $1.26^{*}$ & $1.27^{*}$ & $1.23^{*}$ & $1.23^{*}$ & $1.25^{*}$ \\
+ & $(0.72)$ & $(0.71)$ & $(0.71)$ & $(0.71)$ & $(0.71)$ \\
+Observations & 76,532 & 76,532 & 76,532 & 76,532 & 76,532 \\
+\addlinespace
+\multicolumn{6}{l}{\textit{Tied totals decided by the tie-break rule}} \\
+Podium (3rd place) & $0.83$ & $0.70$ & $0.52$ & $0.52$ & $1.04$ \\
+ & $(0.54)$ & $(0.54)$ & $(0.54)$ & $(0.54)$ & $(0.67)$ \\
+Observations & 22,012 & 22,012 & 22,012 & 22,012 & 22,012 \\
+\addlinespace
+\multicolumn{6}{l}{\textit{Margin within 2\% and tied totals combined}} \\
+Podium (3rd place) & $0.99^{**}$ & $0.95^{**}$ & $0.81^{*}$ & $0.81^{*}$ & $0.81^{*}$ \\
+ & $(0.44)$ & $(0.43)$ & $(0.43)$ & $(0.43)$ & $(0.44)$ \\
+Observations & 98,544 & 98,544 & 98,544 & 98,544 & 98,544 \\
+\addlinespace
+\midrule
+Controls & No & Yes & Yes & Yes & Yes \\
+Federation fixed effects & No & No & Yes & Yes & Yes \\
+Year fixed effects & No & No & No & Yes & Yes \\
+Contest fixed effects & No & No & No & No & Yes \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Same specifications as Table~\ref{tab:main} after keeping contests in which neither the 3rd- nor the 4th-placed lifter had another entry at the meet. Standard errors clustered by lifter and by contest (two-way) in parentheses. $^{*}$ $p<0.10$, $^{**}$ $p<0.05$, $^{***}$ $p<0.01$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

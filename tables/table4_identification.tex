@@ -1,0 +1,51 @@
+\begin{table}[!htbp]\centering
+\small
+\caption{Further checks of the identification}\label{tab:ident}
+\begin{threeparttable}
+\begin{tabular}{lcc}
+\toprule
+ & Estimate & Observations \\
+\midrule
+\multicolumn{3}{l}{\textit{Difference in discontinuities (stacked boundaries)}} \\
+\quad Podium boundary minus 2nd/3rd boundary & $0.58$ & 257,828 \\
+ & $(0.94)$ & \\
+\quad Podium boundary minus 4th/5th boundary & $1.29$ & 257,828 \\
+ & $(1.05)$ & \\
+\quad Podium boundary minus mean of placebo boundaries & $0.94$ & 257,828 \\
+ & $(0.87)$ & \\
+\multicolumn{3}{l}{\textit{Placebo outcome}} \\
+\quad Competed in the 12 months before the contest & $-0.26$ & 87,458 \\
+ & $(0.63)$ & \\
+\multicolumn{3}{l}{\textit{Sample}} \\
+\quad Both lifters with a single entry at the meet & $1.25^{*}$ & 76,532 \\
+ & $(0.71)$ & \\
+\quad Contests with a complete sequence of places & $1.58^{**}$ & 76,826 \\
+ & $(0.72)$ & \\
+\multicolumn{3}{l}{\textit{Final attempts (full-power contests with attempt data)}} \\
+\quad Order decided by a final deadlift attempt & $1.75$ & 15,544 \\
+ & $(1.51)$ & \\
+\quad Order settled before the final deadlift attempts & $0.87$ & 9,280 \\
+ & $(2.59)$ & \\
+\quad 4th place missed a podium-winning final deadlift & $0.80$ & 9,086 \\
+ & $(1.96)$ & \\
+\multicolumn{3}{l}{\textit{Local randomization (difference in means within contests, pp)}} \\
+ & Difference & Contests \\
+\quad Margin within 0.25\% & $2.52$ & 159 \\
+ & [0.685] & \\
+\quad Margin within 0.5\% & $2.31$ & 6,406 \\
+ & [0.002] & \\
+\quad Margin within 1.0\% & $1.75$ & 18,279 \\
+ & [$<$0.001] & \\
+\quad Tied totals & $1.55$ & 12,164 \\
+ & [0.004] & \\
+\multicolumn{3}{l}{\textit{Standard error of the main estimate by clustering level}} \\
+\quad Lifter only & $(0.70)$ & \\
+\quad Contest only & $(0.69)$ & \\
+\quad Lifter and contest (two-way, main) & $(0.70)$ & \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Rows report the podium coefficient of column (5) of Table~\ref{tab:main}, Panel A, or its variant. The difference in discontinuities stacks the pairs at the boundaries between 2nd and 3rd, 3rd and 4th, and 4th and 5th place within 2\%, with boundary-specific slopes and podium indicators, common controls and fixed effects for each contest and boundary. The placebo outcome omits the controls. A final deadlift decides the order when the lifter placed 4th missed a third attempt that would have taken the podium or the lifter placed 3rd needed a successful third attempt to stay ahead. Local randomization compares the two lifters of each contest and reports in brackets the two-sided randomization $p$-value from 20,000 random reassignments of the podium within contests \citep{cattaneo2015}. Standard errors clustered by lifter and by contest (two-way) in parentheses. $^{*}$ $p<0.10$, $^{**}$ $p<0.05$, $^{***}$ $p<0.01$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

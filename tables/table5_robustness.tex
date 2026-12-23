@@ -1,0 +1,45 @@
+\begin{table}[!htbp]\centering
+\caption{Robustness of the effect of reaching the podium}\label{tab:robust}
+\begin{threeparttable}
+\begin{tabular}{lcc}
+\toprule
+ & Estimate & Observations \\
+\midrule
+\multicolumn{3}{l}{\textit{Main estimate}} \\
+\quad Column (5) of Table~\ref{tab:main}, Panel A & $1.40^{**}$ & 81,876 \\
+ & $(0.70)$ & \\
+\multicolumn{3}{l}{\textit{Fixed effects}} \\
+\quad Federation and year fixed effects (column 4) & $1.88^{***}$ & 84,397 \\
+ & $(0.69)$ & \\
+\quad Contest fixed effects without controls & $1.40^{**}$ & 81,876 \\
+ & $(0.71)$ & \\
+\multicolumn{3}{l}{\textit{Bandwidth and kernel}} \\
+\quad Bandwidth 1\%, uniform kernel & $3.37^{**}$ & 36,558 \\
+ & $(1.35)$ & \\
+\quad Bandwidth 3\%, uniform kernel & $1.96^{***}$ & 120,948 \\
+ & $(0.52)$ & \\
+\quad Bandwidth 1\%, triangular kernel & $2.72^{*}$ & 36,558 \\
+ & $(1.58)$ & \\
+\quad Bandwidth 2\%, triangular kernel & $1.75^{**}$ & 81,876 \\
+ & $(0.79)$ & \\
+\quad Bandwidth 3\%, triangular kernel & $1.77^{***}$ & 120,948 \\
+ & $(0.59)$ & \\
+\quad MSE-optimal bandwidth (1.98\%), triangular kernel & $1.76^{**}$ & 80,908 \\
+ & $(0.80)$ & \\
+\quad Robust bias-corrected, no controls or fixed effects & $2.02^{*}$ & 83,379 \\
+ & $(1.09)$ & \\
+\multicolumn{3}{l}{\textit{Sample}} \\
+\quad Excluding contests with exactly four lifters & $1.72^{**}$ & 71,110 \\
+ & $(0.73)$ & \\
+\multicolumn{3}{l}{\textit{Horizon}} \\
+\quad Competes again within 6 months & $1.38^{**}$ & 86,086 \\
+ & $(0.67)$ & \\
+\quad Competes again within 24 months & $1.04$ & 75,580 \\
+ & $(0.69)$ & \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Each row reports the podium coefficient from a variant of column (5) of Table~\ref{tab:main}, Panel A, in percentage points; the second row uses column (4) and the third omits the controls. The robust bias-corrected estimate follows \citet{calonico2014} with a triangular kernel, standard errors clustered by lifter and no covariates or fixed effects. Standard errors clustered by lifter and by contest (two-way) in parentheses. $^{*}$ $p<0.10$, $^{**}$ $p<0.05$, $^{***}$ $p<0.01$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

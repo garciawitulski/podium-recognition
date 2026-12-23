@@ -1,0 +1,9 @@
+panel,row,estimate,se,n
+balance,Previous-meet DOTS (points),-.4378749383383097,1.594651734693116,56348
+balance,Age (years),.1726959854283457,.1173653312911802,39972
+balance,Bodyweight (kg),.3691362524491703,.0500052745018182,87458
+balance,First meet (percentage points),.2320450708739183,.5763770718684784,87458
+boundary,2nd vs 3rd place (both on the podium),.8075038412414228,.6121568517914652,103832
+boundary,3rd vs 4th place (podium boundary),1.397586661281376,.6952950749617903,81876
+boundary,4th vs 5th place (both off the podium),.0971652559751124,.755093616953406,72120
+closest excluded,Margins of 2.5 kg or less excluded,1.281431633929219,1.380723122893684,47960

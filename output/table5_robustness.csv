@@ -1,0 +1,14 @@
+block,row,estimate,se,n
+Main estimate,"Column (5) of Table~\ref{tab:main}, Panel A",1.397586661281376,.6952950749617903,81876
+Fixed effects,Federation and year fixed effects (column 4),1.884103983383034,.6895106024942578,84397
+Fixed effects,Contest fixed effects without controls,1.398382537212041,.7052738858331857,81876
+Bandwidth and kernel,"Bandwidth 1\%, uniform kernel",3.365294240596674,1.35428159040127,36558
+Bandwidth and kernel,"Bandwidth 3\%, uniform kernel",1.959835079836655,.5199186841411798,120948
+Bandwidth and kernel,"Bandwidth 1\%, triangular kernel",2.723364558877693,1.58170603154873,36558
+Bandwidth and kernel,"Bandwidth 2\%, triangular kernel",1.749600182271304,.7913983138426179,81876
+Bandwidth and kernel,"Bandwidth 3\%, triangular kernel",1.774709958331278,.5858567643421984,120948
+Bandwidth and kernel,"MSE-optimal bandwidth (1.98\%), triangular kernel",1.760745104463233,.7964848294053404,80908
+Bandwidth and kernel,"Robust bias-corrected, no controls or fixed effects",2.024882157721606,1.093952050439799,83379
+Sample,Excluding contests with exactly four lifters,1.723864632942171,.7315255594560842,71110
+Horizon,Competes again within 6 months,1.381213165383576,.6691006823803378,86086
+Horizon,Competes again within 24 months,1.041330135179728,.6928903444690451,75580

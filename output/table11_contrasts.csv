@@ -1,0 +1,11 @@
+sample,contrast,estimate,se,p,n
+all,"Mean jump at 4th/5th, 5th/6th and 6th/7th",.5745189291845846,.4739908565387569,,467266
+all,Medal (3rd/4th) minus rank-only mean,.8192963511470582,.8478747289195088,,467266
+all,Medal colour (2nd/3rd) minus rank-only mean,.2225941179682546,.7739991123056212,,467266
+all,Winning (1st/2nd) minus rank-only mean,-.4774608289706189,.7508520587971704,,467266
+all,Equal jumps at the rank-only boundaries,,,.7655033962783446,467266
+seven,"Mean jump at 4th/5th, 5th/6th and 6th/7th",.7479865087040495,.4974449220400099,,281994
+seven,Medal (3rd/4th) minus rank-only mean,.9490111797632689,.9832267339233685,,281994
+seven,Medal colour (2nd/3rd) minus rank-only mean,1.15688780831318,.9691485860125843,,281994
+seven,Winning (1st/2nd) minus rank-only mean,-.6627207598597894,1.0004402251852,,281994
+seven,Equal jumps at the rank-only boundaries,,,.87701263423215,281994

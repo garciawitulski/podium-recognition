@@ -1,0 +1,24 @@
+number,value,se,p
+Contests with a 3rd and a 4th place,236171,,
+Contests within 2% (Table 1),46389,,
+"Contests within 2%, % of all contests",19.64212371544347,,
+Tied contests,14410,,
+Federations within 2%,341,,
+"Margins that are multiples of 2.5 kg, %",58.20325974473957,,
+"Tied contests: lighter lifter on the podium, %",87.14639047766269,,
+"Tied contests: same bodyweight, %",12.08069253362189,,
+Tied contests: median difference in bodyweight (kg),1.11999999999999,,
+"Main estimate, % of the return rate of the 4th place",2.103316033362876,,
+"Main estimate, lower limit of the 95% interval",.0348083143562701,,
+"Main estimate, upper limit of the 95% interval",2.760365008206481,,
+Pooled estimate,1.294227518225129,.4240645120860063,.002273531278197
+Tied minus untied contests,-.1510744739304435,.8831201233521628,.8641695131250526
+"10 points of previous-meet DOTS, main specification",-.0842267435503277,.0274691474284516,
+"Another entry at the meet, 3rd place, near, %",7.722490513970334,,
+"Another entry at the meet, 4th place, near, %",2.18594228746513,,
+"Another entry at the meet, 3rd place, tied, %",13.33888541883545,,
+"Another entry at the meet, 4th place, tied, %",3.856557693793956,,
+Full-power contests with attempt records,13749,,
+"Competed in the 12 months before, 4th place, %",68.35966978435363,,
+Meets implied by the higher return rate,.0353607582552492,,
+"Pooled estimate, contests without other entries",.8132949856808237,.4379892742298407,.0633277535496455

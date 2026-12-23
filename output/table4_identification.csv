@@ -1,0 +1,17 @@
+block,row,estimate,se,p,n
+difference in discontinuities,Podium boundary minus 2nd/3rd boundary,.5832748091836363,.9392815135683312,,257828
+difference in discontinuities,Podium boundary minus 4th/5th boundary,1.289476406596884,1.045399812887835,,257828
+difference in discontinuities,Podium boundary minus mean of placebo boundaries,.9363756078902599,.8669186489006584,,257828
+placebo outcome,Competed in the 12 months before the contest,-.2589697381047621,.6255200613545011,,87458
+sample,Both lifters with a single entry at the meet,1.250779399257988,.7116268340909139,,76532
+sample,Contests with a complete sequence of places,1.578845195573516,.7223387704471108,,76826
+final attempts,Order decided by a final deadlift attempt,1.746196797491189,1.512377956289006,,15544
+final attempts,Order settled before the final deadlift attempts,.8678316833916016,2.585266899011049,,9280
+final attempts,4th place missed a podium-winning final deadlift,.8028680164291212,1.960752325968779,,9086
+local randomization,Margin within 0.25\%,2.515723270440252,,.68515,159
+local randomization,Margin within 0.5\%,2.310334061817047,,.00175,6406
+local randomization,Margin within 1.0\%,1.745172055364079,,.00005,18279
+local randomization,Tied totals,1.545544228872082,,.0037,12164
+clustering,Lifter only,,.6956940111041589,,
+clustering,Contest only,,.6949223140347344,,
+clustering,Lifter and contest,,.6952950749617903,,

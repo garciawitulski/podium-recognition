@@ -1,0 +1,43 @@
+\begin{table}[!htbp]\centering
+\caption{Effect of reaching the podium on competing again within 12 months}\label{tab:main}
+\begin{threeparttable}
+\begin{tabular}{lccccc}
+\toprule
+ & (1) & (2) & (3) & (4) & (5) \\
+\midrule
+\multicolumn{6}{l}{\textit{Panel A. Regression discontinuity, margin in \% of the 4th-place total ($|m|\le 2\%$)}} \\
+Podium (3rd place) & $1.46^{**}$ & $1.63^{**}$ & $1.88^{***}$ & $1.88^{***}$ & $1.40^{**}$ \\
+ & $(0.70)$ & $(0.69)$ & $(0.69)$ & $(0.69)$ & $(0.70)$ \\
+Observations & 84,397 & 84,397 & 84,397 & 84,397 & 81,876 \\
+Lifters & 69,811 & 69,811 & 69,811 & 69,811 & 67,824 \\
+\addlinespace
+\multicolumn{6}{l}{\textit{Panel B. Tied totals decided by the tie-break rule}} \\
+Podium (3rd place) & $0.39$ & $0.91^{*}$ & $1.27^{**}$ & $1.24^{**}$ & $1.75^{***}$ \\
+ & $(0.52)$ & $(0.51)$ & $(0.51)$ & $(0.51)$ & $(0.65)$ \\
+Observations & 25,749 & 25,749 & 25,749 & 25,749 & 24,328 \\
+Lifters & 24,009 & 24,009 & 24,009 & 24,009 & 22,730 \\
+\addlinespace
+\multicolumn{6}{l}{\textit{Panel C. Regression discontinuity, margin in kg ($|m|\le 5$ kg)}} \\
+Podium (3rd place) & $1.33$ & $1.39$ & $1.90^{**}$ & $1.91^{**}$ & $1.51$ \\
+ & $(0.94)$ & $(0.92)$ & $(0.92)$ & $(0.92)$ & $(0.93)$ \\
+Observations & 72,328 & 72,328 & 72,328 & 72,328 & 69,288 \\
+Lifters & 62,044 & 62,044 & 62,044 & 62,044 & 59,627 \\
+\addlinespace
+\multicolumn{6}{l}{\textit{Panel D. Margin within 2\% and tied totals combined}} \\
+Podium (3rd place) & $0.72^{*}$ & $1.19^{***}$ & $1.48^{***}$ & $1.48^{***}$ & $1.29^{***}$ \\
+ & $(0.42)$ & $(0.41)$ & $(0.41)$ & $(0.41)$ & $(0.42)$ \\
+Observations & 110,146 & 110,146 & 110,146 & 110,146 & 106,204 \\
+Lifters & 87,912 & 87,912 & 87,912 & 87,912 & 84,931 \\
+\addlinespace
+\midrule
+Controls & No & Yes & Yes & Yes & Yes \\
+Federation fixed effects & No & No & Yes & Yes & Yes \\
+Year fixed effects & No & No & No & Yes & Yes \\
+Contest fixed effects & No & No & No & No & Yes \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Linear probability models of competing in any meet within 365 days, in percentage points. Each observation is a lifter placed 3rd or 4th in a contest. Panels A and C include the margin and its interaction with the podium indicator, with a uniform kernel within the stated bandwidth. Panel D stacks the contests of Panels A and B, in which the margin terms are zero for tied contests. Column (1) includes only the podium indicator and, in Panels A and C, the margin terms. Column (2) adds age, sex, log bodyweight, previous-meet DOTS, indicators for missing age and for a first meet, event, equipment, drug-tested division and the log number of lifters in the contest. Column (5), the main specification, adds contest fixed effects, which absorb the federation and year fixed effects and the controls that do not vary within a contest, so it compares the two lifters of the same contest and keeps contests in which both have the outcome. Standard errors clustered by lifter and by contest (two-way) in parentheses. $^{*}$ $p<0.10$, $^{**}$ $p<0.05$, $^{***}$ $p<0.01$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

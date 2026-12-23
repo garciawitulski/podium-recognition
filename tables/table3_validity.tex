@@ -1,0 +1,33 @@
+\begin{table}[!htbp]\centering
+\caption{Validity of the regression discontinuity design}\label{tab:valid}
+\begin{threeparttable}
+\begin{tabular}{lcc}
+\toprule
+ & Estimate & Observations \\
+\midrule
+\multicolumn{3}{l}{\textit{Panel A. Pre-determined characteristics at the cutoff}} \\
+\quad Previous-meet DOTS (points) & $-0.44$ & 56,348 \\
+ & $(1.59)$ & \\
+\quad Age (years) & $0.17$ & 39,972 \\
+ & $(0.12)$ & \\
+\quad Bodyweight (kg) & $0.37^{***}$ & 87,458 \\
+ & $(0.05)$ & \\
+\quad First meet (percentage points) & $0.23$ & 87,458 \\
+ & $(0.58)$ & \\
+\multicolumn{3}{l}{\textit{Panel B. Competes again within 12 months at other cutoffs}} \\
+\quad 2nd vs 3rd place (both on the podium) & $0.81$ & 103,832 \\
+ & $(0.61)$ & \\
+\quad 3rd vs 4th place (podium boundary) & $1.40^{**}$ & 81,876 \\
+ & $(0.70)$ & \\
+\quad 4th vs 5th place (both off the podium) & $0.10$ & 72,120 \\
+ & $(0.76)$ & \\
+\multicolumn{3}{l}{\textit{Panel C. Excluding the closest contests}} \\
+\quad Margins of 2.5 kg or less excluded & $1.28$ & 47,960 \\
+ & $(1.38)$ & \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Panel A regresses each pre-determined characteristic on the podium indicator with the margin terms and contest fixed effects, without other covariates, within 2\% of the cutoff; previous-meet DOTS excludes first meets and age excludes lifters without a recorded age, so each row keeps contests in which both lifters have the characteristic. Panel B repeats column (5) of Table~\ref{tab:main}, Panel A, at the boundaries between 2nd and 3rd place and between 4th and 5th place, where the podium does not change; estimates in percentage points. Panel C drops contests decided by 2.5 kg or less. Standard errors clustered by lifter and by contest (two-way) in parentheses. $^{*}$ $p<0.10$, $^{**}$ $p<0.05$, $^{***}$ $p<0.01$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
