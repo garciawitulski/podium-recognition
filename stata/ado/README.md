@@ -1,0 +1,1 @@
+Version 9.2.0 (3 November 2023) of `rdrobust`, by Sebastian Calonico, Matias D. Cattaneo, Max H. Farrell and Rocío Titiunik, copied without changes from the [repository of the package](https://github.com/rdpackages/rdrobust/tree/60c61fe/stata). It runs in Stata 15; later versions need Stata 16.

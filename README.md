@@ -24,7 +24,7 @@ global SKIP_BUILD 1
 do stata/00_master.do
 ```
 
-`00_setup.do` installs `ftools`, `reghdfe` and version 9.2.0 of `rdrobust`. `00_master.do` runs the steps in order from the files in `data/`; each step writes its log to `logs/`, its estimates to `output/` and its tables to `tables/`. The run takes about eight minutes in Stata/MP with four cores.
+`00_setup.do` installs `ftools` and `reghdfe`, and `stata/ado/` holds version 9.2.0 of `rdrobust`, which runs in Stata 15. `00_master.do` runs the steps in order from the files in `data/`; each step writes its log to `logs/`, its estimates to `output/` and its tables to `tables/`. The run takes about six minutes in Stata/MP with four cores.
 
 To rebuild `data/` as well, save the [OpenPowerlifting release of 28 November 2026](https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html) as `data/raw/openpowerlifting-latest.zip` and run `do stata/00_master.do` without the second line, which adds about seven minutes.
 

@@ -1,6 +1,9 @@
 * _programs.do - programs shared by the do-files of this folder
 * Outcomes measured as shares are coded 0 or 100, so their coefficients read as percentage points.
 
+* version 9.2.0 of rdrobust, in stata/ado/
+quietly adopath ++ "$ROOT/stata/ado"
+
 * date of the release: an outcome over h days is defined for contests held at least h days before it
 global END = td(28nov2026)
 
