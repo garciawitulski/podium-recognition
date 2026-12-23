@@ -88,7 +88,7 @@ forvalues i = 1/4 {
     tab_row "\quad `name`i'' & `r(b)' & & `=strtrim(string(`n_all', "%12.0fc"))'"
     tab_row " & `err' & &"
 }
-tab_close "Panel A reports the coefficient on the upper place of column (5) of Table~\ref{tab:main}, Panel A, estimated separately at each boundary within 2\% of the lower-placed total. At the 1st/2nd boundary, runners-up who won another division of the same meet are dropped, as runners-up who reached the podium in another division are dropped at the 3rd/4th boundary. Panel B stacks the six boundaries with boundary-specific slopes and upper-place indicators, common controls and fixed effects for each contest and boundary, and reports linear combinations of the six jumps; the test that the three rank-only jumps are equal has @p=`=strtrim(string(`p_all', "%9.3f"))'@. Percentage points. $SENOTE"
+tab_close "Panel A reports the coefficient on the upper place of column (5) of Table~\ref{tab:main}, Panel A, estimated separately at each boundary within 2\% of the lower-placed total. At the 1st/2nd boundary, runners-up who won another division of the same meet are dropped, as lifters placed 4th who reached the podium in another division are dropped at the 3rd/4th boundary. Panel B stacks the six boundaries with boundary-specific slopes and upper-place indicators, common controls and fixed effects for each contest and boundary, and reports linear combinations of the six jumps; the test that the three rank-only jumps are equal has @p=`=strtrim(string(`p_all', "%9.3f"))'@. Percentage points. $SENOTE"
 
 * ---------------------------------------------------------------- Table 12
 * the jump and one slope in the margin common to both sides; their ratio is in % of the 4th-placed total
