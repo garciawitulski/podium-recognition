@@ -1,4 +1,4 @@
-* 08_boundaries.do - Table 11 (jump at each boundary between places), Table 12 (value of the medal) and the estimates of Figure 5
+* 08_boundaries.do - Table 7 (jump at each boundary between places), Table 8 (value of the medal) and the estimates of Figure 5
 version 15
 clear all
 set more off
@@ -16,7 +16,7 @@ local kind4 "rank only"
 local kind5 "rank only"
 local kind6 "rank only"
 
-* ---------------------------------------------------------------- Table 11
+* ---------------------------------------------------------------- Table 7
 * each boundary, in all contests and in contests with at least seven ranked lifters
 res_open byte k str10 boundary str20 changes str10 sample double(estimate se n contests base)
 forvalues k = 1/6 {
@@ -30,7 +30,7 @@ forvalues k = 1/6 {
     podreg ret365 if n_c >= 7, column(5) rv(mpct)
     post res (`k') ("`boundary`k''") ("`kind`k''") ("seven") (r(b)) (r(se)) (r(n)) (r(contests)) (r(base))
 }
-res_close table11_boundaries
+res_close table7_boundaries
 
 * the six boundaries in one regression; each contrast is three times the difference in the table and is divided by three
 local contrast1 "d4 + d5 + d6"
@@ -68,9 +68,9 @@ foreach s in all seven {
     local p_`s' = chi2tail(r(df), r(df) * r(F))
     post res ("`s'") ("Equal jumps at the rank-only boundaries") (.) (.) (`p_`s'') (_N)
 }
-res_close table11_contrasts
+res_close table7_contrasts
 
-tab_open table11_boundaries lccc "The jump in competing again at each boundary between adjacent places" tab:bound
+tab_open table7_boundaries lccc "The jump in competing again at each boundary between adjacent places" tab:bound
 tab_row " & Estimate & Contests & Observations"
 tab_text "\midrule"
 tab_row "\multicolumn{4}{l}{\textit{Panel A. Jump at each boundary between adjacent places}}"
@@ -90,14 +90,14 @@ forvalues i = 1/4 {
 }
 tab_close "Panel A reports the coefficient on the upper place of column (5) of Table~\ref{tab:main}, Panel A, estimated separately at each boundary within 2\% of the lower-placed total. At the 1st/2nd boundary, runners-up who won another division of the same meet are dropped, as lifters placed 4th who reached the podium in another division are dropped at the 3rd/4th boundary. Panel B stacks the six boundaries with boundary-specific slopes and upper-place indicators, common controls and fixed effects for each contest and boundary, and reports linear combinations of the six jumps; the test that the three rank-only jumps are equal has @p=`=strtrim(string(`p_all', "%9.3f"))'@. Percentage points. $SENOTE"
 
-* ---------------------------------------------------------------- Table 12
+* ---------------------------------------------------------------- Table 8
 * the jump and one slope in the margin common to both sides; their ratio is in % of the 4th-placed total
 load_pairs 3
 gen byte near = margin != 0 & abs(mpct) <= 2 & !missing(ret365)
 bysort cid: egen byte both = total(near)
 quietly summarize total if near & both == 2 & !podium, detail
 local median = r(p50)
-tab_open table12_medal_value lcccc "The value of the medal in units of the margin" tab:value
+tab_open table8_medal_value lcccc "The value of the medal in units of the margin" tab:value
 tab_row " & Jump at the cutoff & Slope in the margin & Ratio (\% of total) & Contests"
 tab_text "\midrule"
 res_open byte h double(jump jump_se slope slope_se ratio ratio_se n contests median_total_4th kg kg_low kg_high)
@@ -125,7 +125,7 @@ foreach h in 2 4 6 8 10 {
     cells `slope' `slope_se'
     tab_row " & `s1' & `r(se)' & @(`=strtrim(string(`ratio_se', "%9.2f"))')@ &"
 }
-res_close table12_medal_value
+res_close table8_medal_value
 tab_close "Each row estimates column (5) of Table~\ref{tab:main}, Panel A, with one slope in the margin common to both sides of the cutoff, within the stated bandwidth. With contest fixed effects, the jump is the difference in competing again between the two lifters of a contest that the margin does not explain, and the slope is the change in competing again for each percentage point of the 4th-place total by which a lifter finished further ahead. The ratio of the two, in per cent of the 4th-place total, is the margin that would raise competing again as much as the medal, with its standard error by the delta method in parentheses. Jump and slope in percentage points. $SENOTE"
 
 * ---------------------------------------------------------------- Figure 5b: gap between the two lifters of a contest by margin

@@ -1,4 +1,4 @@
-* 07_heterogeneity.do - Table 9 (heterogeneity along nine dimensions) and Table 10 (prior expectations)
+* 07_heterogeneity.do - Table A.4 (heterogeneity along nine dimensions) and Table A.5 (prior expectations)
 version 15
 clear all
 set more off
@@ -6,7 +6,7 @@ do "$ROOT/stata/_programs.do"
 load_podium
 keep if margin != 0 & abs(mpct) <= 2 & !missing(ret365)
 
-* ---------------------------------------------------------------- Table 9
+* ---------------------------------------------------------------- Table A.4
 gen byte g1 = cond(sex == "M":sex, 1, cond(sex == "F":sex, 2, .))
 gen byte g2 = cond(missing(age), ., cond(age < 18, 1, cond(age < 24, 2, cond(age < 40, 3, 4))))
 gen byte g3 = cond(n_prev == 0, 1, cond(n_prev == 1, 2, cond(n_prev <= 3, 3, cond(n_prev <= 9, 4, 5))))
@@ -88,7 +88,7 @@ forvalues d = 1/9 {
 restore
 
 capture file close tab
-quietly file open tab using "$ROOT/tables/table9_heterogeneity.tex", write text replace
+quietly file open tab using "$ROOT/tables/tableA4_heterogeneity.tex", write text replace
 res_open str60 dimension str60 group double(estimate se n p_equal p_holm q_bh)
 forvalues part = 1/2 {
     tab_text "\begin{table}[!htbp]\centering"
@@ -124,9 +124,9 @@ forvalues part = 1/2 {
     tab_text "\end{table}"
 }
 file close tab
-res_close table9_heterogeneity
+res_close tableA4_heterogeneity
 
-* ---------------------------------------------------------------- Table 10
+* ---------------------------------------------------------------- Table A.5
 * a podium is expected when the previous-meet DOTS score ranks third or better among the ranked lifters of the contest
 gen byte expected = exp_rank <= 3 if !missing(prev_dots, exp_rank)
 podgroups ret365, by(expected)
@@ -134,7 +134,7 @@ local p = r(p)
 foreach s in b0 se0 n0 b1 se1 n1 {
     local `s' = r(`s')
 }
-tab_open table10_expectations lcc "The effect of reaching the podium by prior expectations" tab:expect
+tab_open tableA5_expectations lcc "The effect of reaching the podium by prior expectations" tab:expect
 tab_row " & Estimate & Observations"
 tab_text "\midrule"
 res_open str60 group double(estimate se n p_equal)
@@ -144,5 +144,5 @@ post res ("Both lifters expected the podium") (`b1') (`se1') (`n1') (`p')
 tab_est "Both lifters expected the podium" `b1' `se1' `n1'
 tab_row "Difference (@p@-value of equality) & @`=strtrim(string(`b1' - `b0', "%9.2f"))'@ &"
 tab_row " & @(`=strtrim(string(`p', "%9.3f"))')@ &"
-res_close table10_expectations
+res_close tableA5_expectations
 tab_close "Column (5) of Table~\ref{tab:main}, Panel A, with the podium indicator and the margin terms interacted with the group. All placed lifters of each contest are ranked by their previous-meet DOTS score; the podium is expected when that rank is third or better. The comparison keeps contests in which both lifters had a previous meet and the same expectation. The @p@-value tests the equality of the two podium coefficients. $SENOTE"

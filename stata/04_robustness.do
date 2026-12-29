@@ -1,11 +1,11 @@
-* 04_robustness.do - Table 5 (robustness), Table A1 (contests without other entries) and the estimates of Figure 3
+* 04_robustness.do - Table 4 (robustness), Table A.2 (contests without other entries) and the estimates of Figure 3
 version 15
 clear all
 set more off
 do "$ROOT/stata/_programs.do"
 load_pairs 3
 
-* ---------------------------------------------------------------- Table 5
+* ---------------------------------------------------------------- Table 4
 * bandwidth that minimises the mean squared error, and robust bias-corrected estimate
 gen byte wide = margin != 0 & abs(mpct) <= 10 & !missing(ret365)
 quietly rdrobust ret365 mpct if wide, c(0) vce(cluster id)
@@ -14,7 +14,7 @@ local rbc = e(tau_bc)
 local rbc_se = e(se_tau_rb)
 local rbc_n = e(N_h_l) + e(N_h_r)
 
-tab_open table5_robustness lcc "Robustness of the effect of reaching the podium" tab:robust
+tab_open table4_robustness lcc "Robustness of the effect of reaching the podium" tab:robust
 tab_row " & Estimate & Observations"
 tab_text "\midrule"
 res_open str30 block str60 row double(estimate se n)
@@ -59,7 +59,7 @@ podreg ret183 if margin != 0 & abs(mpct) <= 2, column(5) rv(mpct)
 variant "Horizon" "Competes again within 6 months" `r(b)' `r(se)' `r(n)'
 podreg ret730 if margin != 0 & abs(mpct) <= 2, column(5) rv(mpct)
 variant "Horizon" "Competes again within 24 months" `r(b)' `r(se)' `r(n)'
-res_close table5_robustness
+res_close table4_robustness
 tab_close "Each row reports the podium coefficient from a variant of column (5) of Table~\ref{tab:main}, Panel A, in percentage points; the second row uses column (4) and the third omits the controls. The robust bias-corrected estimate follows \citet{calonico2014} with a triangular kernel, standard errors clustered by lifter and no covariates or fixed effects. $SENOTE"
 
 * ---------------------------------------------------------------- Figure 3: bandwidths from 0.75% to 4%
@@ -71,7 +71,7 @@ forvalues i = 3/16 {
 }
 res_close fig3_bandwidth
 
-* ---------------------------------------------------------------- Table A1
+* ---------------------------------------------------------------- Table A.2
 load_podium
 bysort cid: egen byte single = total(n_entries == 1)
 gen byte near = margin != 0 & abs(mpct) <= 2 & single == 2
@@ -85,7 +85,7 @@ local sample3 "near | tied"
 local margin1 "rv(mpct)"
 local margin2 ""
 local margin3 "rv(mpct)"
-tab_open tableA1_single_entry lccccc "Model ladder in contests where neither lifter had another entry at the meet" tab:single
+tab_open tableA2_single_entry lccccc "Model ladder in contests where neither lifter had another entry at the meet" tab:single
 tab_row " & (1) & (2) & (3) & (4) & (5)"
 tab_text "\midrule"
 res_open str60 sample byte column double(estimate se n contests base_4th)
@@ -108,7 +108,7 @@ forvalues p = 1/3 {
     }
     tab_text "\addlinespace"
 }
-res_close tableA1_single_entry
+res_close tableA2_single_entry
 tab_text "\midrule"
 tab_row "Controls & No & Yes & Yes & Yes & Yes"
 tab_row "Federation fixed effects & No & No & Yes & Yes & Yes"

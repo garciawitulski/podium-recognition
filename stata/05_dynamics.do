@@ -1,4 +1,4 @@
-* 05_dynamics.do - Table 6 and the estimates of Figure 4: the effect month by month
+* 05_dynamics.do - Table A.3 and the estimates of Figure 4: the effect month by month
 version 15
 clear all
 set more off
@@ -22,8 +22,8 @@ forvalues m = 1/36 {
 }
 res_close fig4_dynamics
 
-* ---------------------------------------------------------------- Table 6
-tab_open table6_dynamics lcc "Dynamics of the effect of reaching the podium" tab:dyn
+* ---------------------------------------------------------------- Table A.3
+tab_open tableA3_dynamics lcc "Dynamics of the effect of reaching the podium" tab:dyn
 tab_row " & Estimate & Observations"
 tab_text "\midrule"
 res_open str60 outcome double(estimate se n base_4th)
@@ -38,5 +38,5 @@ tab_est "Never competes again in the data (pp)" `r(b)' `r(se)' `r(n)'
 podreg days, column(5) rv(mpct)
 post res ("Days to the next meet, censored at 730") (r(b)) (r(se)) (r(n)) (r(base))
 tab_est "Days to the next meet, censored at 730" `r(b)' `r(se)' `r(n)'
-res_close table6_dynamics
+res_close tableA3_dynamics
 tab_close "Column (5) of Table~\ref{tab:main}, Panel A, on contests held at least three years before the date of the release, so that every horizon uses the same contests. Competing again within @k@ months counts any appearance in the archive. Never competing again means no later appearance in the archive. Days to the next meet are censored at 730 for lifters who do not return within two years. $SENOTE"

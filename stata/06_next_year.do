@@ -1,4 +1,4 @@
-* 06_next_year.do - Table 7 (contest size, first podiums and activity) and Table 8 (where lifters compete and how they perform)
+* 06_next_year.do - Table 5 (contest size, first podiums and activity) and Table 6 (where lifters compete and how they perform)
 version 15
 clear all
 set more off
@@ -6,8 +6,8 @@ do "$ROOT/stata/_programs.do"
 load_podium
 keep if margin != 0 & abs(mpct) <= 2 & !missing(ret365)
 
-* ---------------------------------------------------------------- Table 7
-tab_open table7_mechanisms lcc "Mechanisms: contest size, first podiums and activity after the meet" tab:mech
+* ---------------------------------------------------------------- Table 5
+tab_open table5_mechanisms lcc "Mechanisms: contest size, first podiums and activity after the meet" tab:mech
 tab_row " & Estimate & Observations"
 tab_text "\midrule"
 res_open str60 row double(estimate se n mean_4th)
@@ -59,11 +59,11 @@ foreach v in n_meets same_fed other_fed nat_12 {
     post res ("``v''") (r(b)) (r(se)) (r(n)) (`mean')
     tab_est "\quad ``v''" `r(b)' `r(se)' `r(n)' `=cond("`v'" == "n_meets", 3, 2)'
 }
-res_close table7_mechanisms
+res_close table5_mechanisms
 tab_close "Each row reports the podium coefficient from column (5) of Table~\ref{tab:main}, Panel A, estimated on the stated sample or outcome. Panel A splits contests into thirds of the highest place recorded in the contest. Panel B keeps contests in which both lifters had at least one previous meet and the same history, either both or neither having reached a podium (3rd place or better) in an earlier contest. Panel C uses outcomes defined for all lifters, equal to zero for those who do not compete again within 365 days; competing in the same or in another federation are not exclusive. National or international meets are identified from meet names. Estimates in percentage points except the number of meets. $SENOTE"
 
-* ---------------------------------------------------------------- Table 8
-tab_open table8_next_meet lcccc "Where lifters compete next and how they perform" tab:next
+* ---------------------------------------------------------------- Table 6
+tab_open table6_next_meet lcccc "Where lifters compete next and how they perform" tab:next
 tab_row " & Estimate & Lower & Upper & Observations"
 tab_text "\midrule"
 res_open str60 outcome double(estimate se lower lower_se upper upper_se n base_4th)
@@ -140,5 +140,5 @@ foreach v in ddots_next dtotal_next bomb_next good_next jump_next {
     tab_row " & `err' & @(`t_lower_se')@ & @(`t_upper_se')@ &"
 }
 post res ("Share trimmed (percent of the returners placed 3rd)") (100 * `share') (.) (.) (.) (.) (.) (.) (.)
-res_close table8_next_meet
+res_close table6_next_meet
 tab_close "Panel A uses column (5) of Table~\ref{tab:main}, Panel A, with outcomes defined for every lifter with a full year of follow-up, equal to zero for those who do not return. Places come from the state and country of each meet; weight class and equipment are compared with those of the contest. Panel B uses the first later meet in the same event within 365 days and column (4), because contest fixed effects would keep only contests in which both lifters return; continuous outcomes are winsorized at the 1st and 99th percentiles. In Panel B the estimate uses all returners and the lower and upper bounds trim the side with the higher return rate by the share of its returners attributable to the podium and drop either its highest or its lowest outcomes, following \citet{lee2009}. $SENOTE"

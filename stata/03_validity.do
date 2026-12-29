@@ -1,4 +1,4 @@
-* 03_validity.do - Table 3 (validity of the design) and Table 4 (further checks of the identification)
+* 03_validity.do - Table 3 (validity of the design) and Table A.1 (further checks of the identification)
 version 15
 clear all
 set more off
@@ -40,8 +40,8 @@ tab_est "\quad Margins of 2.5 kg or less excluded" `r(b)' `r(se)' `r(n)'
 res_close table3_validity
 tab_close "Panel A regresses each pre-determined characteristic on the podium indicator with the margin terms and contest fixed effects, without other covariates, within 2\% of the cutoff; previous-meet DOTS excludes first meets and age excludes lifters without a recorded age, so each row keeps contests in which both lifters have the characteristic. Panel B repeats column (5) of Table~\ref{tab:main}, Panel A, at the boundaries between 2nd and 3rd place and between 4th and 5th place, where the podium does not change; estimates in percentage points. Panel C drops contests decided by 2.5 kg or less. $SENOTE"
 
-* ---------------------------------------------------------------- Table 4
-tab_open table4_identification lcc "Further checks of the identification" tab:ident "\small"
+* ---------------------------------------------------------------- Table A.1
+tab_open tableA1_identification lcc "Further checks of the identification" tab:ident "\small"
 tab_row " & Estimate & Observations"
 tab_text "\midrule"
 res_open str40 block str60 row double(estimate se p n)
@@ -160,5 +160,5 @@ tab_row "\quad Lifter and contest (two-way, main) & @(`=strtrim(string(`se_both'
 post res ("clustering") ("Lifter only") (.) (`se_id') (.) (.)
 post res ("clustering") ("Contest only") (.) (`se_cid') (.) (.)
 post res ("clustering") ("Lifter and contest") (.) (`se_both') (.) (.)
-res_close table4_identification
+res_close tableA1_identification
 tab_close "Rows report the podium coefficient of column (5) of Table~\ref{tab:main}, Panel A, or its variant. The difference in discontinuities stacks the pairs at the boundaries between 2nd and 3rd, 3rd and 4th, and 4th and 5th place within 2\%, with boundary-specific slopes and podium indicators, common controls and fixed effects for each contest and boundary. The placebo outcome omits the controls. A final deadlift decides the order when the lifter placed 4th missed a third attempt that would have taken the podium or the lifter placed 3rd needed a successful third attempt to stay ahead. Local randomization compares the two lifters of each contest and reports in brackets the two-sided randomization @p@-value from 20,000 random reassignments of the podium within contests \citep{cattaneo2015}. $SENOTE"

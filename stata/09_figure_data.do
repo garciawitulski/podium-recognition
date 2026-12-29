@@ -1,4 +1,4 @@
-* 09_figure_data.do - points and lines of Figures 1 and 2, and shares of Figure A1
+* 09_figure_data.do - points and lines of Figures 1 and 2, and shares of Figure A.1
 version 15
 clear all
 set more off
@@ -29,7 +29,7 @@ forvalues k = 2/4 {
 }
 res_close fig1_fig2_points
 
-* ---------------------------------------------------------------- Figure A1
+* ---------------------------------------------------------------- Figure A.1
 * one observation per contest: ties and margins in intervals of 2.5 kg up to 15 kg
 res_open byte k byte interval str10 label double(share contests)
 local label0 "Tie"

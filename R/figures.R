@@ -85,7 +85,7 @@ fig4 <- ggplot(months, aes(month, estimate)) +
 save_figure(fig4, "fig4_dynamics", 5.2, 3)
 
 # ---- Figure 5: jump at each boundary between places, and gap between the two lifters by margin
-jumps <- read("table11_boundaries")
+jumps <- read("table7_boundaries")
 jumps <- jumps[jumps$sample == "all", ]
 jumps$places <- factor(jumps$k, labels = paste0(1:6, "\u2013", 2:7))
 jumps$type <- factor(ifelse(jumps$changes == "rank only", "Only the rank changes", "Recognition changes"),
@@ -115,7 +115,7 @@ panel_b <- ggplot(mapping = aes(x, y)) +
        title = "The gap starts above zero and rises with the margin", tag = "b")
 save_figure(panel_a + panel_b + plot_layout(widths = c(1, 1.15)), "fig5_boundaries_and_value", 6.9, 2.8)
 
-# ---- Figure A1: margins between adjacent places
+# ---- Figure A.1: margins between adjacent places
 margins <- read("figA1_margins")
 margins$label <- factor(margins$interval, labels = sub("-", "\u2013", unique(margins$label[order(margins$interval)])))
 margins$boundary <- factor(margins$k, labels = c("2nd/3rd", "3rd/4th", "4th/5th"))

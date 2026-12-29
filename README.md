@@ -41,13 +41,13 @@ Rscript R/figures.R
 | Article | Code |
 | --- | --- |
 | Tables 1 and 2 | `stata/02_main.do` |
-| Tables 3 and 4 | `stata/03_validity.do` |
-| Table 5, Figure 3 and Table A1 | `stata/04_robustness.do` |
-| Table 6 and Figure 4 | `stata/05_dynamics.do` |
-| Tables 7 and 8 | `stata/06_next_year.do` |
-| Tables 9 and 10 | `stata/07_heterogeneity.do` |
-| Tables 11 and 12 and Figure 5 | `stata/08_boundaries.do` |
-| Figures 1, 2 and A1 | `stata/09_figure_data.do` |
+| Table 3 and Appendix Table A.1 | `stata/03_validity.do` |
+| Table 4, Figure 3 and Appendix Table A.2 | `stata/04_robustness.do` |
+| Figure 4 and Appendix Table A.3 | `stata/05_dynamics.do` |
+| Tables 5 and 6 | `stata/06_next_year.do` |
+| Appendix Tables A.4 and A.5 | `stata/07_heterogeneity.do` |
+| Tables 7 and 8 and Figure 5 | `stata/08_boundaries.do` |
+| Figures 1 and 2 and Appendix Figure A.1 | `stata/09_figure_data.do` |
 | Other numbers in the text | `stata/10_text_numbers.do` and `output/release_counts.csv` |
 
 `R/figures.R` draws all the figures.
